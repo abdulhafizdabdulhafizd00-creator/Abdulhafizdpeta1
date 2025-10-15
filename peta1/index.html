@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Aplikasi Peta Sederhana</title>
+  <link rel="stylesheet" href="style.css" />
+  <!-- Leaflet.js untuk peta interaktif -->
+  <link
+    rel="stylesheet"
+    href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+  />
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+</head>
+<body>
+  <div class="container">
+    <div class="card">
+      <h2>🌍 Aplikasi Peta Sederhana</h2>
+
+      <div class="search-box">
+        <input type="text" id="searchInput" placeholder="Cari lokasi..." />
+        <button id="searchBtn">Cari</button>
+      </div>
+
+      <div id="map"></div>
+
+      <div class="info" id="info">
+        Ketik nama kota atau tempat untuk menampilkan lokasinya di peta.
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

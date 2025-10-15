@@ -1,0 +1,73 @@
+/* Reset dasar */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+  }
+  
+  body {
+    background: linear-gradient(135deg, #74b9ff, #a29bfe);
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+  
+  .container {
+    width: 90%;
+    max-width: 600px;
+  }
+  
+  .card {
+    background: #fff;
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+    text-align: center;
+  }
+  
+  h2 {
+    margin-bottom: 15px;
+    color: #2d3436;
+  }
+  
+  .search-box {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 15px;
+  }
+  
+  .search-box input {
+    width: 70%;
+    padding: 8px;
+    border: 1px solid #b2bec3;
+    border-radius: 8px 0 0 8px;
+    outline: none;
+  }
+  
+  .search-box button {
+    background: #0984e3;
+    color: #fff;
+    border: none;
+    padding: 8px 15px;
+    border-radius: 0 8px 8px 0;
+    cursor: pointer;
+    transition: background 0.3s;
+  }
+  
+  .search-box button:hover {
+    background: #74b9ff;
+  }
+  
+  #map {
+    height: 350px;
+    border-radius: 10px;
+    margin-bottom: 15px;
+  }
+  
+  .info {
+    font-size: 14px;
+    color: #636e72;
+  }
+  
